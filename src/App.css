@@ -1,0 +1,158 @@
+.container {
+    width: min(1100px, 92%);
+    margin: 30px auto;
+}
+
+.cabecalho {
+    padding: 30px 16px;
+    text-align: center;
+    color: white;
+    background-color: #244b3b;
+}
+
+.cabecalho h1 {
+    margin: 0 0 10px;
+}
+
+.cabecalho p {
+    margin: 0;
+}
+
+.card-noticia {
+    overflow: hidden;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.card-noticia img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.conteudo-noticia {
+    padding: 20px;
+}
+
+.conteudo-noticia h2 {
+    margin-top: 0;
+}
+
+.conteudo-noticia small {
+    color: #666;
+}
+
+
+.rodape {
+    margin-top: 40px;
+    padding: 20px 16px;
+    text-align: center;
+    color: white;
+    background-color: #244b3b;
+    font-size: 0.9rem;
+}
+
+.rodape p {
+    margin: 5px 0;
+}
+
+
+/* Campo de busca */
+
+.busca-noticias {
+    margin-bottom: 24px;
+}
+
+.busca-noticias label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.busca-noticias input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+/* Lista de notícias */
+
+.lista-noticias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.card-noticia {
+    width: 100%;
+    max-width: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.card-noticia:hover {
+    transform: translateY(-3px);
+}
+
+.card-noticia:focus-visible {
+    outline: 3px solid #145c9e;
+    outline-offset: 3px;
+}
+
+.card-noticia img {
+    height: 220px;
+}
+
+.ler-noticia {
+    color: #145c9e;
+    font-weight: bold;
+}
+
+/* Notícia completa */
+
+.noticia-completa {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.noticia-completa button {
+    margin-bottom: 20px;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.noticia-completa img {
+    display: block;
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+}
+
+.noticia-completa h2 {
+    margin-bottom: 8px;
+}
+
+.metadados {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.texto-noticia {
+    margin-top: 24px;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+.mensagem-erro {
+    color: #b00020;
+}
+
